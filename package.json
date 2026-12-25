@@ -1,11 +1,12 @@
 {
-  "name": "mini-framework",
+  "name": "bomberman-dom",
   "version": "1.0.0",
-  "description": "A mini JS framework with DOM abstraction, routing, state management, and event handling (TypeScript)",
-  "main": "framework/core.ts",
+  "description": "Multiplayer Bomberman rendered with a custom DOM framework, no canvas",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc",
+    "dev": "vite --port 5173",
+    "server": "npm --prefix server start",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
     "start": "vite preview"
   },
   "dependencies": {
