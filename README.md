@@ -2,6 +2,10 @@
 
 An Egyptian-themed multiplayer Bomberman for the browser. Everything on screen is a DOM element: there is no canvas and no game engine. Rendering, state, events and routing run on a small framework we wrote for it.
 
+![A two-player match](docs/screenshots/game.png)
+
+![Lobby with two players waiting](docs/screenshots/lobby.png)
+
 ## Features
 
 - Up to 4 players over Socket.IO, with a lobby and chat
